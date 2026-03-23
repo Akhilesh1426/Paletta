@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Chromata — The Ethereal Lab</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;family=Manrope:wght@700;800&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "secondary-dim": "#505452",
+              "surface-container-high": "#d9ece9",
+              "surface-bright": "#f4fbf9",
+              "outline-variant": "#a0b7b3",
+              "secondary-fixed": "#e1e3e0",
+              "inverse-surface": "#090f0f",
+              "on-tertiary": "#edffd8",
+              "on-surface": "#223634",
+              "inverse-primary": "#6bfed3",
+              "error-container": "#fe8983",
+              "primary": "#006b54",
+              "surface-container": "#e2f1ee",
+              "surface-container-lowest": "#ffffff",
+              "on-error": "#fff7f6",
+              "surface": "#f4fbf9",
+              "error-dim": "#4e0309",
+              "on-primary-container": "#005d49",
+              "on-secondary": "#f7f9f6",
+              "on-error-container": "#752121",
+              "tertiary-fixed-dim": "#daebc5",
+              "surface-container-low": "#ebf6f4",
+              "on-primary": "#dffff1",
+              "on-tertiary-container": "#516043",
+              "background": "#f4fbf9",
+              "on-secondary-container": "#4f5250",
+              "surface-container-highest": "#d0e7e4",
+              "on-tertiary-fixed": "#3f4e32",
+              "tertiary-container": "#e8fad3",
+              "tertiary-dim": "#49583b",
+              "surface-variant": "#d0e7e4",
+              "primary-container": "#68fbd0",
+              "outline": "#697f7c",
+              "inverse-on-surface": "#979e9d",
+              "surface-tint": "#006b54",
+              "on-primary-fixed": "#004938",
+              "on-secondary-fixed-variant": "#595c5a",
+              "on-surface-variant": "#4e6361",
+              "on-primary-fixed-variant": "#006852",
+              "secondary-fixed-dim": "#d2d5d2",
+              "primary-dim": "#005e49",
+              "error": "#9f403d",
+              "primary-fixed-dim": "#57ecc2",
+              "secondary": "#5c605d",
+              "on-tertiary-fixed-variant": "#5c6b4c",
+              "surface-dim": "#c4e0dc",
+              "on-secondary-fixed": "#3d403e",
+              "on-background": "#223634",
+              "tertiary-fixed": "#e8fad3",
+              "tertiary": "#556446",
+              "secondary-container": "#e1e3e0",
+              "primary-fixed": "#68fbd0"
+            },
+            fontFamily: {
+              "headline": ["Manrope"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #f4fbf9;
+            color: #223634;
+        }
+        .ethereal-blur {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="font-body selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#f4fbf9]/80 backdrop-blur-xl shadow-[0_20_40px_rgba(34,54,52,0.05)]">
+<div class="flex justify-between items-center px-12 py-6 w-full max-w-[1440px] mx-auto">
+<div class="text-2xl font-black text-[#223634] tracking-tighter">
+                Chromata
+            </div>
+<div class="hidden md:flex items-center gap-12">
+<a class="font-['Manrope'] font-bold tracking-tight text-sm uppercase text-[#00BF98] border-b-2 border-[#00BF98] pb-1" href="#">Explore</a>
+<a class="font-['Manrope'] font-bold tracking-tight text-sm uppercase text-[#223634]/60 hover:text-[#00BF98] transition-colors" href="#">Library</a>
+<a class="font-['Manrope'] font-bold tracking-tight text-sm uppercase text-[#223634]/60 hover:text-[#00BF98] transition-colors" href="#">Contrast</a>
+</div>
+<div class="flex items-center gap-6">
+<button class="font-['Manrope'] font-bold tracking-tight text-sm uppercase text-[#223634]/60 hover:opacity-80 transition-all duration-300">
+                    Sign In
+                </button>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="relative min-h-screen flex flex-col items-center justify-center px-6 overflow-hidden">
+<!-- Subtle Ambient Background Element -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-primary-container/20 rounded-full blur-[120px] pointer-events-none -z-10"></div>
+<!-- Center Stage -->
+<div class="w-full max-w-4xl text-center flex flex-col items-center">
+<!-- Branding Anchor -->
+<div class="mb-16">
+<h1 class="font-headline text-[120px] md:text-[180px] font-extrabold tracking-tighter leading-none text-on-surface">
+                    Chromata
+                </h1>
+<p class="font-label text-xs uppercase tracking-[0.4em] text-on-surface/40 mt-4">
+                    The Architecture of Color
+                </p>
+</div>
+<!-- Lab Input Container -->
+<div class="w-full max-w-2xl group">
+<div class="relative flex flex-col gap-6 items-center">
+<!-- Search Shell -->
+<div class="w-full bg-on-surface text-surface rounded-xl p-2 flex items-center shadow-2xl shadow-on-surface/10 border border-on-surface/5">
+<input class="flex-grow bg-transparent border-none focus:ring-0 text-lg py-6 px-8 font-body placeholder:text-surface/30 placeholder:italic" placeholder="Describe your project... Give it a mood, an industry, a feeling..." type="text"/>
+<button class="bg-primary hover:bg-primary-dim text-on-primary h-full px-8 py-4 rounded-lg flex items-center gap-3 transition-all duration-300 transform active:scale-95">
+<span class="font-headline font-bold text-sm uppercase tracking-wider">Generate Palette</span>
+<span class="material-symbols-outlined text-[20px]" data-icon="auto_awesome">auto_awesome</span>
+</button>
+</div>
+<!-- Suggestions / Voids -->
+<div class="flex flex-wrap justify-center gap-8 mt-4 opacity-0 group-focus-within:opacity-100 transition-opacity duration-500">
+<span class="text-[10px] uppercase tracking-widest text-on-surface/30 font-bold">Try: Minimalist Nordic Interior</span>
+<span class="text-[10px] uppercase tracking-widest text-on-surface/30 font-bold">Try: 90s Cyberpunk Aesthetic</span>
+<span class="text-[10px] uppercase tracking-widest text-on-surface/30 font-bold">Try: Organic Matcha Branding</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Floating UI / Visual Anchors -->
+<div class="fixed bottom-24 left-12 hidden lg:block">
+<div class="flex flex-col gap-4">
+<div class="w-1 h-12 bg-on-surface/10"></div>
+<div class="text-[10px] [writing-mode:vertical-lr] rotate-180 uppercase tracking-widest text-on-surface/40">Studio Version 2.4</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 bg-transparent">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 w-full max-w-[1440px] mx-auto">
+<div class="font-['Inter'] text-[10px] tracking-widest uppercase opacity-40 text-[#223634]">
+                © 2024 Chromata Lab. All rights reserved.
+            </div>
+<div class="flex gap-12 mt-8 md:mt-0">
+<a class="font-['Inter'] text-[10px] tracking-widest uppercase opacity-40 text-[#223634] hover:opacity-100 hover:text-[#00BF98] transition-opacity" href="#">Privacy</a>
+<a class="font-['Inter'] text-[10px] tracking-widest uppercase opacity-40 text-[#223634] hover:opacity-100 hover:text-[#00BF98] transition-opacity" href="#">Terms</a>
+<a class="font-['Inter'] text-[10px] tracking-widest uppercase opacity-40 text-[#223634] hover:opacity-100 hover:text-[#00BF98] transition-opacity" href="#">Twitter</a>
+<a class="font-['Inter'] text-[10px] tracking-widest uppercase opacity-40 text-[#223634] hover:opacity-100 hover:text-[#00BF98] transition-opacity" href="#">Discord</a>
+</div>
+</div>
+</footer>
+</body></html>
